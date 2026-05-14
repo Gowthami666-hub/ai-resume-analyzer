@@ -1,0 +1,7 @@
+streamlit
+pdfplumber
+pytesseract
+matplotlib
+scikit-learn
+pymupdf
+pillow
